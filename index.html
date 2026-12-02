@@ -403,6 +403,32 @@
         text-underline-offset: 3px;
       }
 
+      .presentation-section {
+        margin-top: 64px;
+      }
+
+      .presentation-description {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.6;
+      }
+
+      .presentation-viewer {
+        overflow: hidden;
+        aspect-ratio: 16 / 9;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        background: var(--paper);
+      }
+
+      .presentation-viewer iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
       .empty-state {
         display: grid;
         min-height: 270px;
@@ -791,6 +817,26 @@
               </p>
               <button class="text-button" id="empty-add" type="button">Add your first project</button>
             </div>
+          </div>
+        </section>
+
+        <section class="presentation-section" aria-labelledby="presentation-title">
+          <div class="projects-heading">
+            <div>
+              <h2 id="presentation-title">NHL Econometrics Presentation</h2>
+              <p class="presentation-description">
+                View the slides below, or open the
+                <a href="./NHL_Econometrics_Presentation_Final.pptx">PowerPoint file</a>.
+              </p>
+            </div>
+          </div>
+          <div class="presentation-viewer">
+            <iframe
+              src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fmatttm7211.github.io%2FNHL_Econometrics_Presentation_Final.pptx"
+              title="NHL Econometrics Presentation"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
           </div>
         </section>
       </main>
