@@ -870,7 +870,17 @@
         function loadProjects() {
           try {
             const saved = localStorage.getItem(storageKey);
-            if (saved === null) return [];
+            if (saved === null) {
+              return [{
+                id: "nhl-econometrics-presentation",
+                name: "NHL Econometrics Presentation",
+                description: "An econometrics presentation analyzing NHL data.",
+                status: "completed",
+                category: "Econometrics",
+                link: "./NHL_Econometrics_Presentation_Final.pptx",
+                date: "2026-12-02",
+              }];
+            }
             const parsed = JSON.parse(saved);
             if (!Array.isArray(parsed)) {
               throw new Error("Saved project data is not a list.");
